@@ -1,101 +1,139 @@
-# 👋 Hi, I'm Praveen Kumar Pandey
+<!-- ================= HERO SECTION ================= -->
 
-### Java Backend Developer | Spring Boot | Microservices | DevOps
+<div align="center">
 
-Building scalable backend applications, exploring distributed systems, and turning ideas into working software.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F2027,50:203A43,100:2C5364&text=Praveen%20Kumar%20Pandey&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20DevOps&descAlignY=58&descSize=16" width="100%" />
 
-\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Java+%7C+Spring+Boot+%7C+Microservices;REST+APIs+%7C+Kafka+%7C+SQL;Docker+%7C+Kubernetes+%7C+CI%2FCD;Building+and+Learning+Every+Day](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=20\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Java+%7C+Spring+Boot+%7C+Microservices;REST+APIs+%7C+Kafka+%7C+SQL;Docker+%7C+Kubernetes+%7C+CI%2FCD;Building+and+Learning+Every+Day)" alt="Typing SVG" /> \</p>
+<br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=23&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=750&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;Docker+%7C+Kubernetes+%7C+DevOps;Building+Scalable+Backend+Systems;Always+Learning+Something+New!" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=TechPraveen&label=PROFILE+VIEWS&color=00F7FF&style=for-the-badge" />
+
+</div>
 
 ---
 
-## 🚀 About Me
+<!-- ================= ABOUT ME ================= -->
 
-- 💻 Software Engineer at **EdgeVerve Systems**
-- ☕ Working with **Java, Spring Boot, and Microservices**
+## 👨‍💻 About Me
+
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+
+- 💼 Software Engineer at **EdgeVerve Systems**
+- ☕ Working with **Java & Spring Boot**
 - 🏦 Experience in **Finacle Banking Solutions**
-- 🐳 Exploring **Docker, Kubernetes, Jenkins, and DevOps**
-- 🔍 Interested in distributed systems, backend architecture, and scalable applications
-- 🛠️ Building projects to strengthen my engineering skills
-- 📍 Based in India
+- ⚙️ Exploring **Microservices & Distributed Systems**
+- 🐳 Learning **Docker, Kubernetes & CI/CD**
+- 🔥 Building real-world backend projects
+- 🎯 Focused on becoming a better software engineer
+
+<br clear="right"/>
 
 ---
 
-## 🧰 Tech Stack
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Technologies & Tools
+
+<div align="center">
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=java,spring,hibernate,maven](https://skillicons.dev/icons?i=java,spring,hibernate,maven)" /> \</p>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" />
 
 ### Database & Messaging
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,kafka](https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,kafka)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,kafka" />
 
 ### DevOps & Cloud
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,linux,bash,git,github](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,linux,bash,git,github)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,linux,bash,git,github" />
 
-### Frontend & Tools
+### Frontend & Development Tools
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,javascript,html,css,bootstrap,postman,vscode](https://skillicons.dev/icons?i=react,javascript,html,css,bootstrap,postman,vscode)" />
-\</p>
+<img src="https://skillicons.dev/icons?i=react,javascript,html,css,bootstrap,postman,vscode" />
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ================= GITHUB STATS ================= -->
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=TechPraveen&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=TechPraveen\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=TechPraveen&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=TechPraveen\&theme=tokyonight\&hide_border=true)" />
-\</p>
+## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img width="45%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=TechPraveen&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=TechPraveen\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=TechPraveen&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=TechPraveen&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechPraveen&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
 
 ## 📈 Contribution Activity
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=TechPraveen&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=TechPraveen\&theme=tokyo-night\&hide_border=true)" />
-\</p>
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=TechPraveen&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=ffffff&area=true&hide_border=true" />
+
+</div>
 
 ---
 
-## 🏆 GitHub Trophies
+<!-- ================= TROPHIES ================= -->
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=TechPraveen&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=TechPraveen\&theme=tokyonight\&no-frame=true\&no-bg=true\&row=1\&column=6)" />
-\</p>
+## 🏆 GitHub Achievements
 
----
+<div align="center">
 
-## 🤝 Let's Connect
+<img src="https://github-profile-trophy.vercel.app/?username=TechPraveen&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" />
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/praveenkpandey/](https://www.linkedin.com/in/praveenkpandey/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:praveenkumarpandeyup\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://twitter.com/ipraveenkpandey](https://twitter.com/ipraveenkpandey)">
-&#x20;   \<img src="[https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/Twitter-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://instagram.com/\_praveen99](https://instagram.com/_praveen99)">
-&#x20;   \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"First, solve the problem. Then, write the code."\</i>
-&#x20; \<br/>\<br/>
-&#x20; ⭐ \<b>Keep Building. Keep Learning. Keep Growing.\</b> 🚀
-\</p>
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/praveenkpandey/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="mailto:praveenkumarpandeyup@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://twitter.com/ipraveenkpandey">
+<img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="https://instagram.com/_praveen99">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Great software is built one problem at a time."
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1500&color=00F7FF&center=true&vCenter=true&width=500&lines=Eat.+Sleep.+Code.+Repeat.;Keep+Building.+Keep+Learning.;Turning+Coffee+Into+Code+%E2%98%95" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" />
+
+</div>
