@@ -1,6 +1,4 @@
-<!-- ================================================= -->
-<!--                  ANIMATED HEADER                 -->
-<!-- ================================================= -->
+<!-- =============== ANIMATED HEADER =============== -->
 
 <div align="center">
 
@@ -18,31 +16,23 @@
 
 ---
 
-<!-- ================================================= -->
-<!--                    ABOUT ME                      -->
-<!-- ================================================= -->
-
 ## 👨‍💻 About Me
 
-<img align="right" width="290" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 - 💼 Software Engineer at **EdgeVerve Systems (An Infosys Company)**
-- 🏦 Working on **Enterprise Banking Technology & Finacle Implementation Projects**
+- 🏦 Working on **Enterprise Banking & Finacle Implementation Projects**
 - ☕ Focused on **Java, Spring Boot & Microservices**
-- 🔍 Experienced in application troubleshooting, log analysis & Root Cause Analysis (RCA)
+- 🔍 Application troubleshooting, log analysis & Root Cause Analysis
 - 🔄 Working across Development, UAT, Pre-Production & Production environments
 - 📨 Working with **Apache Kafka** and event-driven communication
-- 🐳 Exploring **Docker, Kubernetes, Jenkins & CI/CD**
-- 🗄️ Database experience with **Oracle SQL & MySQL**
-- 🚀 Interested in backend architecture, distributed systems & scalable applications
+- 🐳 Docker, Kubernetes, Jenkins & CI/CD
+- 🗄️ Oracle SQL & MySQL
+- 🚀 Interested in backend architecture and distributed systems
 
 <br clear="right"/>
 
 ---
-
-<!-- ================================================= -->
-<!--              PROFESSIONAL EXPERIENCE              -->
-<!-- ================================================= -->
 
 ## 💼 Professional Experience
 
@@ -50,11 +40,11 @@
 
 **Software Engineer | Banking Technology**
 
-Working on enterprise banking implementation and customization projects, contributing to application troubleshooting, environment support, and backend system analysis.
+Working on enterprise banking implementation and customization projects.
 
-**Key Areas of Work:**
+**Key Areas of Work**
 
-- Banking application implementation and client-specific customizations
+- Banking application implementation and client-specific customization
 - Java and Spring Boot application troubleshooting
 - Microservices log analysis and Root Cause Analysis (RCA)
 - Kafka event and message flow analysis
@@ -64,43 +54,29 @@ Working on enterprise banking implementation and customization projects, contrib
 
 ---
 
-<!-- ================================================= -->
-<!--                    TECH STACK                    -->
-<!-- ================================================= -->
-
-## ⚡ Technologies & Tools
+## ⚡ Tech Stack
 
 <div align="center">
 
 ### ☕ Backend Development
 
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" />
 
 ### 🗄️ Database & Messaging
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,kafka" />
-
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,mongodb,kafka&theme=dark" />
 
 ### 🐳 DevOps & Cloud
 
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,linux,bash,git,github" />
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,aws,linux,bash,git,github&theme=dark" />
 
-<br/><br/>
+### 🎨 Frontend & Tools
 
-### 🎨 Frontend & Development Tools
-
-<img src="https://skillicons.dev/icons?i=react,javascript,html,css,bootstrap,postman,vscode" />
+<img src="https://skillicons.dev/icons?i=react,javascript,html,css,bootstrap,postman,vscode&theme=dark" />
 
 </div>
 
 ---
-
-<!-- ================================================= -->
-<!--                  FEATURED PROJECT                 -->
-<!-- ================================================= -->
 
 ## 🚀 Featured Project
 
@@ -114,41 +90,27 @@ A microservices-based application designed to manage shared expenses, track bala
 
 **Core Technologies**
 
-<img src="https://skillicons.dev/icons?i=java,spring,docker,mysql,redis,react" />
+<img src="https://skillicons.dev/icons?i=java,spring,docker,mysql,redis,react&theme=dark" />
 
 <br/><br/>
 
 <a href="https://github.com/techpraveen">
-<img src="https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-<!-- ================================================= -->
-<!--                  GITHUB STATS                    -->
-<!-- ================================================= -->
-
-## 📊 GitHub Analytics
+## 🔥 GitHub Contribution Streak
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=techpraveen&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=techpraveen&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=techpraveen&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="65%" src="https://github-readme-streak-stats.herokuapp.com/?user=techpraveen&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
 ---
-
-<!-- ================================================= -->
-<!--                    CONNECT                       -->
-<!-- ================================================= -->
 
 ## 🌐 Let's Connect
 
@@ -173,10 +135,6 @@ A microservices-based application designed to manage shared expenses, track bala
 </div>
 
 ---
-
-<!-- ================================================= -->
-<!--                    FOOTER                        -->
-<!-- ================================================= -->
 
 <div align="center">
 
